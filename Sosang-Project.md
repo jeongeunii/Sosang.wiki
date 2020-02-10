@@ -26,13 +26,13 @@
 * **지역 및 외식업종 선택**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권02.PNG" width="50%" height="50%" alt="메인페이지"></img>  
 * **업종 분석**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권03_업종분석.PNG" width="60%" height="60%" alt="메인페이지"></img>
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권04.PNG" width="60%" height="60%" alt="메인페이지"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권03_업종분석.PNG" width="70%" height="60%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권04.PNG" width="70%" height="60%" alt="메인페이지"></img>  
   
 * **상권 평가**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권21.PNG" width="60%" height="60%" alt="메인페이지"></img>
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권23.PNG" width="60%" height="60%" alt="메인페이지"></img>
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권24.PNG" width="60%" height="60%" alt="메인페이지"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권21.PNG" width="70%" height="60%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권23.PNG" width="70%" height="60%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권24.PNG" width="70%" height="60%" alt="메인페이지"></img>  
   
 * **최근 검색 이력**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권44_검색이력.PNG" width="60%" height="60%" alt="메인페이지"></img>  
