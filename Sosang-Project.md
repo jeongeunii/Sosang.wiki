@@ -11,6 +11,8 @@
 * Spring, JavaScript, Ajax, MySQL  
 ## 개발 환경  
 * Window 8, Oracle, apache-tomcat-8.5.47, SpringToolSuite4, cafe24, MySQL Workbench
+## 담당 업무  
+* 시스템 분석/설계, 점포 데이터 수집 및 추출, 점포 데이터를 통한 업종 분석 및 화면 구현
 ## 프로젝트 내용  
 * **메인페이지**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG" width="60%" height="60%" alt="메인페이지"></img>  
