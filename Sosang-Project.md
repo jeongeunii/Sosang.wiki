@@ -32,3 +32,5 @@ Window 8, Oracle, apache-tomcat-8.5.47, SpringToolSuite4, cafe24, MySQL Workbenc
   
 * **최근 검색 이력**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권44_검색이력.PNG" width="60%" height="60%" alt="메인페이지"></img>  
+
+* **내 손안의 강남 상권 페이지 이동 -> https://jeongeunii.github.io/Sosang/**
