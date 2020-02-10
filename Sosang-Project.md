@@ -12,8 +12,19 @@ Spring, JavaScript, Ajax, MySQL
 ## 개발 환경  
 Window 8, Oracle, apache-tomcat-8.5.47, SpringToolSuite4, cafe24, MySQL Workbench
 ## 프로젝트 내용  
-* 메인페이지  
+* **메인페이지**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG" width="60%" height="60%" alt="메인페이지"></img>  
-* 
-
-![상권분석 메인 페이지](https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG)  
+* **로그인 및 회원가입**  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권32_로그인.PNG" width="40%" height="40%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권26.PNG" width="40%" height="40%" alt="메인페이지"></img>  
+* **지역 및 외식업종 선택**  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권02.PNG" width="50%" height="50%" alt="메인페이지"></img>  
+* **업종 분석**  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권03_업종분석.PNG" width="60%" height="60%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권04.PNG" width="60%" height="60%" alt="메인페이지"></img>  
+* **상권 평가**  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권21.PNG" width="60%" height="60%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권23.PNG" width="60%" height="60%" alt="메인페이지"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권24.PNG" width="60%" height="60%" alt="메인페이지"></img>  
+* **최근 검색 이력**  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권44_검색이력.PNG" width="60%" height="60%" alt="메인페이지"></img>  
