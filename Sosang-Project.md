@@ -12,4 +12,8 @@ Spring, JavaScript, Ajax, MySQL
 ## 개발 환경  
 Window 8, Oracle, apache-tomcat-8.5.47, SpringToolSuite4, cafe24, MySQL Workbench
 ## 프로젝트 내용  
-ㅇㅇ  
+* 메인페이지  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG" width="60%" height="60%" alt="메인페이지"></img>  
+* 
+
+![상권분석 메인 페이지](https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG)  
