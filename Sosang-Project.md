@@ -7,11 +7,9 @@
   * 로그인 & 회원가입 & 회원 정보 수정
   * 업종, 매출, 인구, 지역 분석을 토대로 한 상권 평가
   * 최근 검색 이력
-## 플로우차트
+## 주요 기술  
+Spring, JavaScript, Ajax, MySQL  
+## 개발 환경  
+Window 8, Oracle, apache-tomcat-8.5.47, SpringToolSuite4, cafe24, MySQL Workbench
+## 프로젝트 내용  
 ㅇㅇ  
-## 주요 기능
-ㅇㅇ  
-## 기타 기능
-ㅇㅇ  
-## 문제 해결 방법
-ㅇㅇ 
