@@ -1,4 +1,4 @@
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권_로고(배경없음).png" width="25%" height="25%" alt="로고"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권_로고(배경없음).png" width="20%" height="20%" alt="로고"></img>  
 ## 프로젝트 개요
 * **프로젝트 이름**  
 내 손안의 강남 상권  
