@@ -29,12 +29,12 @@
   
 * **업종 분석**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권03_업종분석.PNG" width="75%" height="60%" alt="업종분석"></img>
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권04.PNG" width="75%" height="60%" alt="업종분석"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권04.PNG" width="80%" height="80%" alt="업종분석"></img>  
   
 * **상권 평가**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권21.PNG" width="75%" height="60%" alt="상권평가"></img>
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권23.PNG" width="75%" height="60%" alt="상권평가"></img>
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권24.PNG" width="75%" height="60%" alt="상권평가"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권21.PNG" width="80%" height="80%" alt="상권평가"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권23.PNG" width="80%" height="80%" alt="상권평가"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권24.PNG" width="80%" height="80%" alt="상권평가"></img>  
   
 * **최근 검색 이력**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권44_검색이력.PNG" width="65%" height="60%" alt="검색이력"></img>  
