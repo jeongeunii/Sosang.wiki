@@ -18,17 +18,17 @@
 * Window 8, Oracle, apache-tomcat-8.5.47, SpringToolSuite4, cafe24, MySQL Workbench  
 ## 프로젝트 내용  
 * **메인페이지**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG" width="65%" height="60%" alt="메인페이지"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권01_메인.PNG" width="70%" height="70%" alt="메인페이지"></img>  
   
 * **로그인 및 회원가입**  
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권32_로그인.PNG" width="25%" height="40%" alt="로그인"></img> 
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권26.PNG" width="23%" height="40%" alt="회원가입"></img>  
   
 * **지역 및 외식업종 선택**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권02.PNG" width="50%" height="50%" alt="지역및업종선택"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권02.PNG" width="60%" height="60%" alt="지역및업종선택"></img>  
   
 * **업종 분석**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권03_업종분석.PNG" width="75%" height="60%" alt="업종분석"></img>
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권03_업종분석.PNG" width="80%" height="80%" alt="업종분석"></img>
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권04.PNG" width="80%" height="80%" alt="업종분석"></img>  
   
 * **상권 평가**  
@@ -37,6 +37,6 @@
 <img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권24.PNG" width="80%" height="80%" alt="상권평가"></img>  
   
 * **최근 검색 이력**  
-<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권44_검색이력.PNG" width="65%" height="60%" alt="검색이력"></img>  
+<img src="https://github.com/jeongeunii/Sosang/blob/master/images/상권44_검색이력.PNG" width="70%" height="70%" alt="검색이력"></img>  
 
 * **내 손안의 강남 상권 페이지 이동 -> https://jeongeunii.github.io/Sosang/**
